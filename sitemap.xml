@@ -2,48 +2,422 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.cancunislamicwedding.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/"/>
   </url>
   <url>
-    <loc>https://www.cancunislamicwedding.com/es/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.cancunislamicwedding.com/es</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/"/>
   </url>
   <url>
-    <loc>https://www.cancunislamicwedding.com/fr/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.cancunislamicwedding.com/fr</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/"/>
   </url>
   <url>
-    <loc>https://www.cancunislamicwedding.com/ar/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.cancunislamicwedding.com/ar</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/islamic-wedding-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-islamica-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-islamique-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/islamic-wedding-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-islamica-playa-del-carmen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-islamique-playa-del-carmen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/islamic-wedding-playa-del-carmen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-playa-del-carmen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-playa-del-carmen"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/islamic-wedding-tulum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-tulum"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-tulum"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-islamica-tulum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-tulum"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-tulum"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-islamique-tulum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-tulum"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-tulum"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/islamic-wedding-tulum</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-islamica-tulum"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-islamique-tulum"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/islamic-wedding-tulum"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/islamic-wedding-tulum"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/nikah-imam-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/imam-para-nikah-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/imam-nikah-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/nikah-imam-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-nikah-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-imam-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-imam-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/halal-resort-wedding-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-halal-resort-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-halal-resort-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/halal-resort-wedding-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-halal-resort-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-resort-wedding-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-resort-wedding-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-cenote-playa-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-cenote-plage-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/nikah-cenote-playa-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-cenote-playa-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-cenote-plage-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/nikah-cenote-plage-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-cenote-playa-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-cenote-plage-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/cenote-beach-nikah-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-cenote-playa-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-cenote-plage-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/cenote-beach-nikah-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/cenote-beach-nikah-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-civil-extranjeros-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-civil-mexique-etrangers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-civil-extranjeros-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-civil-extranjeros-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-civil-mexique-etrangers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-civil-mexique-etrangers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-civil-extranjeros-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-civil-mexique-etrangers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/legal-marriage-mexico-foreigners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-civil-extranjeros-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-civil-mexique-etrangers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/legal-marriage-mexico-foreigners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/legal-marriage-mexico-foreigners"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/halal-catering-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/catering-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/traiteur-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/catering-halal-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/catering-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/traiteur-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/traiteur-halal-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/catering-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/traiteur-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/halal-catering-cancun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/catering-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/traiteur-halal-cancun"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/halal-catering-cancun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/halal-catering-cancun"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-musulmana-destino-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-musulman-destination-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-musulmana-destino-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-musulmana-destino-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-musulman-destination-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-musulman-destination-mexique</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-musulmana-destino-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-musulman-destination-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/muslim-destination-wedding-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-musulmana-destino-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-musulman-destination-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/muslim-destination-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/muslim-destination-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-interreligiosa-musulmana-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-mixte-musulman-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/boda-interreligiosa-musulmana-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-interreligiosa-musulmana-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-mixte-musulman-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/mariage-mixte-musulman-mexique</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-interreligiosa-musulmana-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-mixte-musulman-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/interfaith-muslim-wedding-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/boda-interreligiosa-musulmana-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/mariage-mixte-musulman-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/interfaith-muslim-wedding-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/interfaith-muslim-wedding-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-bodas-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-pour-mariages-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/imam-para-bodas-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-bodas-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-pour-mariages-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/imam-pour-mariages-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-bodas-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-pour-mariages-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/imam-for-weddings-riviera-maya</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/imam-para-bodas-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/imam-pour-mariages-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/imam-for-weddings-riviera-maya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/imam-for-weddings-riviera-maya"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/nikah-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-en-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/es/nikah-en-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-en-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/fr/nikah-mexique</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-en-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+  </url>
+  <url>
+    <loc>https://www.cancunislamicwedding.com/ar/nikah-mexico</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/nikah-en-mexico"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/nikah-mexique"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.cancunislamicwedding.com/ar/nikah-mexico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cancunislamicwedding.com/nikah-mexico"/>
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/contact"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/contact"/>
@@ -52,8 +426,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/es/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/contact"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/contact"/>
@@ -62,8 +434,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/fr/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/contact"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/contact"/>
@@ -72,8 +442,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/ar/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/contact"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/contact"/>
@@ -82,8 +450,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/privacy"/>
@@ -92,8 +458,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/es/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/privacy"/>
@@ -102,8 +466,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/fr/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/privacy"/>
@@ -112,8 +474,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/ar/privacy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/privacy"/>
@@ -122,8 +482,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/terms"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/terms"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/terms"/>
@@ -132,8 +490,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/es/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/terms"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/terms"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/terms"/>
@@ -142,8 +498,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/fr/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/terms"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/terms"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/terms"/>
@@ -152,8 +506,6 @@
   </url>
   <url>
     <loc>https://www.cancunislamicwedding.com/ar/terms</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cancunislamicwedding.com/terms"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.cancunislamicwedding.com/es/terms"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.cancunislamicwedding.com/fr/terms"/>

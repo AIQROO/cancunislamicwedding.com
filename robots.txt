@@ -1,28 +1,24 @@
 User-agent: *
 Allow: /
-Disallow: /assets/img/photo-*-w120.jpg
 Disallow: /404
 Disallow: /es/404
 Disallow: /fr/404
 Disallow: /ar/404
 
-# GPT crawlers, Perplexity, Anthropic, etc.
+User-agent: Googlebot
+User-agent: bingbot
+User-agent: OAI-SearchBot
 User-agent: GPTBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: Google-Extended
 Allow: /
+Disallow: /404
+Disallow: /es/404
+Disallow: /fr/404
+Disallow: /ar/404
 
 Sitemap: https://www.cancunislamicwedding.com/sitemap.xml
